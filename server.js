@@ -1,29 +1,24 @@
-requere('dontenv').config();
+require('dotenv').config();
 
-//Importar o express, responsavel pelo servido http
 const express = require('express');
 
-// Importa o CORS para permitir requisiçoes do Front-End
 const cors = require('cors');
 
-//Importar as rotas de produtos
-const produtosRoutes = require('./routes/produtoRoutes')
+const produtosRoutes = require('./routes/produtoRoutes.js')
 
-//Permite requisicoes de origens diferentes durante o
-appendFile,use(cors())
+const app = express()
 
-//permite que o servidor interprete corpos e requisicoes
-appendFile.use(express.json());
+app.use(cors());
 
-//Disponibiliza os arquivos html css e js da pasta public
-app.use('/api/produtos', produtoRoutes)
+app.use(express.json());
 
-//rota simples para verificar se a api esta funcionando
-app.get('/api/produtosBase')
+app.use(express.static('public'));
+
+app.use('/api/produtos',require('./routes/produtoRoutes') );
 
 
-const port = process.env.PORT || 3000 
+const PORT = process.env.PORT || 3000;
 
 app.listen(PORT, () => {
-    console.log('servidor rodando em http://localhost:${PORT}')
+    console.log(`Servidor rodando em http://localhost:${PORT}`);
 })
