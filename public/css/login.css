@@ -7,6 +7,7 @@
     --borda: #c9d4dd;
     --destaque: #1f6f8b;
     --destaque-escuro: #165468;
+    --erro: #c0392b;
 }
 
 * {
@@ -15,7 +16,7 @@
     padding: 0;
 }
 
-/* Página centralizada, com o conteúdo num "cartão" */
+/* Página centralizada */
 body {
     min-height: 100vh;
     display: flex;
@@ -35,23 +36,28 @@ h1 {
     letter-spacing: -0.02em;
 }
 
-/* Campos */
-.container {
+/* Cartão do formulário */
+.login-form {
     width: 100%;
     max-width: 360px;
     display: flex;
     flex-direction: column;
-    gap: 0.4rem;
+    gap: 1rem;
     padding: 2rem;
     background: var(--cartao);
     border-radius: 12px;
     box-shadow: 0 8px 24px rgba(28, 43, 54, 0.08);
 }
 
+.login-form div {
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+}
+
 label {
     font-size: 0.9rem;
     color: var(--texto-suave);
-    margin-top: 0.6rem;
 }
 
 input {
@@ -65,18 +71,24 @@ input {
     transition: border-color 0.2s, box-shadow 0.2s;
 }
 
+input::placeholder {
+    color: #9aa8b3;
+}
+
 input:focus {
     outline: none;
     border-color: var(--destaque);
     box-shadow: 0 0 0 3px rgba(31, 111, 139, 0.2);
 }
 
-/* Botão */
-#botoes {
-    width: 100%;
-    max-width: 360px;
+/* Mensagem de erro (fica vazia até o JS preencher) */
+#mensagemErro {
+    min-height: 1.2em;
+    font-size: 0.9rem;
+    color: var(--erro);
 }
 
+/* Botão */
 button {
     width: 100%;
     padding: 0.85rem;
@@ -101,7 +113,7 @@ button:focus-visible {
 
 /* Celular */
 @media (max-width: 400px) {
-    .container {
+    .login-form {
         padding: 1.5rem;
     }
 

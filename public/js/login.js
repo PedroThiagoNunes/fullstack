@@ -1,13 +1,20 @@
-const btnLogin = document.getElementById("btnlogin");
-const senha = document.getElementById("senha");
-const email = document.getElementById("email");
 
-btnLogin.addEventListener("click", function (event) {
-    event.preventDefault(); 
+const botaoEntrar = document.getElementById("botaoEntrar");
+const Email = document.getElementById("email");
+const Senha = document.getElementById("senha");
+const mensagemErro = document.getElementById("mensagemErro");
 
-    if (senha.value === "senha123" && email.value === "fulano@gmail.com") {
-        window.location.href = "../public/index.html";
-    } else {
-        alert("E-mail ou senha incorretos");
-    }
+botaoEntrar.addEventListener("click", (event) => {
+  event.preventDefault();
+
+  const usuario = Email.value;
+  const senha = Senha.value;
+
+  if (usuario === "thiago@gmail.com" && senha === "senha123") {
+    mensagemErro.textContent = "";
+    window.location.href = '../index.html';
+  } else {
+    mensagemErro.textContent = "Usuário ou senha incorretos. Tente novamente.";
+  }
 });
+
