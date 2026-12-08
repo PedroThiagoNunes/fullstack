@@ -1,0 +1,111 @@
+/* Paleta */
+:root {
+    --fundo: #e8eef3;
+    --cartao: #ffffff;
+    --texto: #1c2b36;
+    --texto-suave: #5b6b78;
+    --borda: #c9d4dd;
+    --destaque: #1f6f8b;
+    --destaque-escuro: #165468;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* Página centralizada, com o conteúdo num "cartão" */
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 1.5rem;
+    padding: 1.5rem;
+    font-family: "Segoe UI", system-ui, -apple-system, Roboto, sans-serif;
+    color: var(--texto);
+    background: var(--fundo);
+}
+
+h1 {
+    font-size: 2rem;
+    font-weight: 600;
+    letter-spacing: -0.02em;
+}
+
+/* Campos */
+.container {
+    width: 100%;
+    max-width: 360px;
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+    padding: 2rem;
+    background: var(--cartao);
+    border-radius: 12px;
+    box-shadow: 0 8px 24px rgba(28, 43, 54, 0.08);
+}
+
+label {
+    font-size: 0.9rem;
+    color: var(--texto-suave);
+    margin-top: 0.6rem;
+}
+
+input {
+    width: 100%;
+    padding: 0.75rem 0.9rem;
+    font-size: 1rem;
+    color: var(--texto);
+    border: 1px solid var(--borda);
+    border-radius: 8px;
+    background: #f9fbfc;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+input:focus {
+    outline: none;
+    border-color: var(--destaque);
+    box-shadow: 0 0 0 3px rgba(31, 111, 139, 0.2);
+}
+
+/* Botão */
+#botoes {
+    width: 100%;
+    max-width: 360px;
+}
+
+button {
+    width: 100%;
+    padding: 0.85rem;
+    font-size: 1rem;
+    font-weight: 600;
+    color: #fff;
+    background: var(--destaque);
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+button:hover {
+    background: var(--destaque-escuro);
+}
+
+button:focus-visible {
+    outline: 3px solid rgba(31, 111, 139, 0.4);
+    outline-offset: 2px;
+}
+
+/* Celular */
+@media (max-width: 400px) {
+    .container {
+        padding: 1.5rem;
+    }
+
+    h1 {
+        font-size: 1.6rem;
+    }
+}
