@@ -28,7 +28,9 @@ CRIAR usuarios:
 
 LOGIN usuarios:
 <br>
+<img width="732" height="142" alt="usuario-PUT" src="https://github.com/user-attachments/assets/09a5b472-032f-4438-a22e-d79421fca259" />
 
+<br>
 
 # Banco de dados
 <br>
