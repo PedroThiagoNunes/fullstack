@@ -1,6 +1,7 @@
 CRIAR produto:
 <br>
 <img width="706" height="191" alt="produto-POST" src="https://github.com/user-attachments/assets/e7327a21-69ef-45c5-be30-77df722c955b" />
+<br>
 BUSCAR produto:
 <br>
 <img width="718" height="426" alt="produto-BUSCAR" src="https://github.com/user-attachments/assets/c41e1a60-4646-481d-84d6-c187cfc21dc2" />
