@@ -1,13 +1,13 @@
 CRIAR produto:
 <br>
 <img width="706" height="191" alt="produto-POST" src="https://github.com/user-attachments/assets/e7327a21-69ef-45c5-be30-77df722c955b" />
-BUSCAR PRODUTO:
+BUSCAR produto:
 <br>
 <img width="718" height="426" alt="produto-BUSCAR" src="https://github.com/user-attachments/assets/c41e1a60-4646-481d-84d6-c187cfc21dc2" />
 buscarPorID:
 <br>
 <img width="724" height="168" alt="produto-buscarPorID" src="https://github.com/user-attachments/assets/97501949-0f8d-4e1d-b05a-bca5acbc0be5" />
-ATUALIZAR porduto:
+ATUALIZAR produto:
 <br>
 <img width="731" height="156" alt="produto-PUT" src="https://github.com/user-attachments/assets/6652f4fa-770d-49b8-baf1-f2ac896bfb6b" />
 DELETE produto:
